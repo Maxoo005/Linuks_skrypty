@@ -1,0 +1,9 @@
+services:
+  lab:
+    build: .
+    image: so-lab
+    volumes:
+      - .:/work
+    working_dir: /work
+    stdin_open: true
+    tty: true
