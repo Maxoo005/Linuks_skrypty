@@ -9,10 +9,6 @@ Rozwiązania **40 zadań** z laboratorium *Systemów Operacyjnych*: skrypty do p
 prawami dostępu, dowiązaniami i drzewami katalogów oraz do przetwarzania tekstu.
 Każdy skrypt jest przetestowany w kontenerze Dockera i uruchamiany jako zwykły użytkownik, nie root.
 
-> Założenie projektu: **kod ma być prosty i czytelny.** Bez sztuczek i bez jednolinijkowców,
-> których nie da się wytłumaczyć. Każdy skrypt da się przeczytać od góry do dołu i obronić
-> przed prowadzącym.
-
 ---
 
 ## ✨ W skrócie
